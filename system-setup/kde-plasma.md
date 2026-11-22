@@ -2,6 +2,9 @@ Fedora-specific setup lives in [`fedora.md`](./fedora.md).
 
 Last reviewed on Plasma 6.8.
 
+> [!WARNING]
+> Always safely remove USB drives. Linux caches writes to them, and Dolphin's copy progress only follows the real write since [KDE Frameworks 6.32](https://blogs.kde.org/2026/10/27/fixing-kio-copy-to-usb-stick-and-network-filesystems/).
+
 ## Panel (Taskbar)
 
 ### 시스템 트레이 설정
