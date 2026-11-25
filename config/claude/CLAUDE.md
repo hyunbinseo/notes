@@ -30,6 +30,8 @@ Title only. Add a body only when asked, except for these trailers:
 
 ## Writing
 
+Don't hard-wrap prose (e.g. Markdown, commit bodies): one line per paragraph or list item.
+
 Draft content to be posted elsewhere (GitHub issues, PR descriptions, comments, Slack messages) as Markdown files:
 
 - Save them in the repo's `.drafts/` folder and revise them there.
