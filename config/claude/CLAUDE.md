@@ -32,6 +32,8 @@ Title only. Add a body only when asked, except for these trailers:
 
 Don't hard-wrap prose (e.g. Markdown, commit bodies): one line per paragraph or list item.
 
+In chat, label items the user may respond to (findings, options, questions) as A1, A2, …, with a new letter per list (B1, …) that continues across replies, so they can reply by label (e.g. "A1: yes, B3: skip").
+
 Draft content to be posted elsewhere (GitHub issues, PR descriptions, comments, Slack messages) as Markdown files:
 
 - Save them in the repo's `.drafts/` folder and revise them there.
