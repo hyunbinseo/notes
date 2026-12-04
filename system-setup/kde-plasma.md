@@ -29,6 +29,10 @@ Enabled by default. Not customizable. See https://kde.org/ko/announcements/plasm
 
 Applies to both `Ctrl + Meta + Left/Right` and four-finger horizontal swipes.
 
+## Screen Reader
+
+시스템 설정 / 키보드 / 단축키 / 접근성 / 스크린 리더 켜고 끄기: `Meta + Alt + S` 단축키 비활성화
+
 ## KRunner
 
 See https://www.reddit.com/r/kde/comments/v9snu6/comment/ne5anfl
