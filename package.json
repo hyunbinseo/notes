@@ -7,19 +7,19 @@
 		"prepare": "vp config"
 	},
 	"devDependencies": {
-		"svelte": "^5.57.0",
+		"svelte": "^5.60.2",
 		"typescript": "^7.0.2",
 		"vite-plus": "catalog:"
 	},
 	"devEngines": {
 		"packageManager": {
 			"name": "pnpm",
-			"version": "12.4.1",
+			"version": "12.29.0",
 			"onFail": "download"
 		},
 		"runtime": {
 			"name": "node",
-			"version": "24.21.0",
+			"version": "26.15.0",
 			"onFail": "download"
 		}
 	}
