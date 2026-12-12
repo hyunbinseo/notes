@@ -6,6 +6,7 @@ These files apply on edit:
 | ---------------------------- | --------------------------- | -------- |
 | `claude/CLAUDE.md`           | `~/.claude/CLAUDE.md`       | Symlink  |
 | `editorconfig/.editorconfig` | `~/.editorconfig`           | Symlink  |
+| `oxfmt/.oxfmtrc.json`        | `~/.oxfmtrc.json`           | Symlink  |
 | `zed/keymap.json`            | `~/.config/zed/keymap.json` | Symlink  |
 | `zsh/functions.zsh`          | `~/.zshrc`                  | `source` |
 
