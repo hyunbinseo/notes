@@ -17,8 +17,7 @@
 	},
 	"diff_view_style": "split",
 	"edit_predictions": {
-		"allow_data_collection": "no",
-		"provider": "mercury"
+		"allow_data_collection": "no"
 	},
 	"ensure_final_newline_on_save": true,
 	"format_on_save": "on",
