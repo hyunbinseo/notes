@@ -15,7 +15,6 @@
 	"collaboration_panel": {
 		"dock": "left"
 	},
-	"diff_view_style": "split",
 	"edit_predictions": {
 		"allow_data_collection": "no"
 	},
