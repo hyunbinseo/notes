@@ -10,4 +10,11 @@ These files apply on edit:
 | `zed/keymap.json`            | `~/.config/zed/keymap.json` | Symlink  |
 | `zsh/functions.zsh`          | `~/.zshrc`                  | `source` |
 
-Other files are references. Copy them and keep them updated.
+These files are references. Copy them and keep them updated:
+
+| File                   | Target                                     |
+| ---------------------- | ------------------------------------------ |
+| `claude/settings.json` | `~/.claude/settings.json`                  |
+| `vscode/settings.json` | `~/.config/Code/User/settings.json`        |
+| `zed/extensions.md`    | `~/.local/share/zed/extensions/installed/` |
+| `zed/settings.json`    | `~/.config/zed/settings.json`              |
