@@ -34,7 +34,7 @@ Don't hard-wrap prose (e.g. Markdown, commit bodies): one line per paragraph or 
 
 In chat, label items the user may respond to (findings, options, questions) as A1, A2, …, with a new letter per list (B1, …) that continues across replies, so they can reply by label (e.g. "A1: yes, B3: skip").
 
-Draft content to be posted elsewhere (GitHub issues, PR descriptions, comments, Slack messages) as Markdown files:
+Draft content to be posted elsewhere (GitHub issues, PR descriptions, comments, Slack or Google Chat messages) as Markdown files:
 
 - Save them in the repo's `.drafts/` folder and revise them there.
   - If the global gitignore lacks `.drafts/`, add it.
@@ -43,5 +43,9 @@ Draft content to be posted elsewhere (GitHub issues, PR descriptions, comments, 
   - After posting, ask whether to delete them.
 - Keep them concise: short sentences, no padding or restated context.
 - Follow the repo's issue or PR template if one exists.
+- For Google Chat messages:
+  - Use only `*bold*`, `_italic_`, `~strike~`, `` `code` ``, code blocks, `-` or `1.` lists (not nested), and `>` quotes.
+  - Never use `**` or `~~`: either one disables inline formatting for the whole message.
+  - Headings, tables, and `[text](url)` links don't render; use bare URLs.
 - End GitHub references with a space or punctuation (not `#70처럼`).
 - Don't post without explicit confirmation.
